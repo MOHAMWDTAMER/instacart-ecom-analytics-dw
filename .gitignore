@@ -1,0 +1,14 @@
+# SSIS / Visual Studio
+bin/
+obj/
+*.suo
+*.user
+.vs/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Power BI temp files
+*.pbix.lock
+~$*.pbix
